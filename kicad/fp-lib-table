@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "behavior_interface")(type "KiCad")(uri "$(KIPRJMOD)/behavior_interface.pretty")(options "")(descr ""))
+)
